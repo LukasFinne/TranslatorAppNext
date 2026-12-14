@@ -14,7 +14,7 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "deepl-node": "^2.0.1",
-    "motion": "^14.10.0",
+    "motion": "^15.0.2",
     "next": "16.5.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.1",
